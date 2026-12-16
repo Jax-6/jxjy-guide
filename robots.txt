@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jax-6.github.io/jxjy-guide/sitemap.xml
